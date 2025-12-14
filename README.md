@@ -17,7 +17,7 @@ This is a simple LED torch circuit consisting of:
 
 - **LED (D1):** 5mm LED for illumination
 - **Resistor (R1):** Current limiting resistor
-- **Switch (SW1):** DPDT push button switch (Omron B3F-50xx compatible)
+- **Switch (SW1):** SPST push button switch (Omron B3F-50xx compatible)
 - **Battery (BT1):** CR2032 coin cell battery holder (Keystone 1058)
 
 The circuit operates by connecting the LED in series with a current-limiting resistor to the battery when the switch is pressed, providing a simple on/off flashlight functionality.
@@ -52,7 +52,7 @@ The circuit operates by connecting the LED in series with a current-limiting res
 |-----------|-----------|-----------|-------------|
 | D1 | LED | LED_THT:LED_D5.0mm | 5mm Through-Hole LED |
 | R1 | Resistor | Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal | Current limiting resistor |
-| SW1 | DPDT Switch | Button_Switch_THT:SW_SPST_Omron_B3F-50xx | Push button switch |
+| SW1 | SPST Switch | Button_Switch_THT:SW_SPST_Omron_B3F-50xx | Push button switch |
 | BT1 | CR2032 Battery | Battery:BatteryHolder_Keystone_1058_1x2032 | Coin cell battery holder |
 
 ## Features
