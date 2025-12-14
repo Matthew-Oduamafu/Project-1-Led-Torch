@@ -5,7 +5,7 @@ A simple and elegant LED torch circuit designed with KiCad. This project demonst
 ## Project Information
 
 - **Title:** Project 1 | LED Torch
-- **Designer:** Matthew Learning
+- **Designer:** Matthew
 - **Company:** Verdiq Ltd
 - **Date:** 2025-11-26
 - **Revision:** 1
@@ -94,8 +94,7 @@ This project is open source and available for educational and personal use.
 
 ## Author
 
-**Matthew Learning**  
-Verdiq Ltd
+**Matthew**  
 
 ---
 
